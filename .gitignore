@@ -1,0 +1,74 @@
+# ===== BACKEND / JAVA / SPRING BOOT =====
+# Maven / Spring Boot build output
+**/target/
+*.class
+*.log
+
+# Maven wrapper binary
+**/.mvn/wrapper/maven-wrapper.jar
+!**/.mvn/wrapper/maven-wrapper.properties
+
+# ===== FRONTEND / REACT / NODE =====
+# Node modules and build output (frontend and any future node projects)
+**/node_modules/
+**/dist/
+**/build/
+
+# NPM / Yarn logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== PYTHON (for recommendation service later) =====
+**/__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ===== IDEs =====
+# IntelliJ / Android Studio
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse
+.project
+.classpath
+.settings/
+.springBeans
+
+# STS
+.apt_generated
+.factorypath
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# VS Code
+.vscode/
+
+# ===== OS JUNK =====
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ===== OTHER =====
+# Optional: ignore this if you don't care about it
+HELP.md
